@@ -644,3 +644,20 @@ footer {
         display: none;
     }
 }
+/* =========================================
+   LOGOTIPO RESPONSIVO Y PROPORCIONAL
+   ========================================= */
+.brand-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0; /* Evita que el menú aplaste o encoja el logo */
+}
+
+.brand-logo img {
+    height: clamp(38px, 4.5vw, 56px); /* Se ajusta fluido entre 38px (móvil) y 56px (PC) */
+    width: auto;                      /* Mantiene la proporción exacta sin deformarse */
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    transition: var(--transition);
+}
