@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAKURA | Restaurante Japonés · Vive cada momento</title>
+    
+    <!-- Tipografía Montserrat desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVEGACIÓN PRINCIPAL -->
+    <header>
+        <div class="container nav-container">
+            <a href="#inicio" class="brand-logo">
+            <img src="images/logo_1.png" alt=""/> </a>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#esencia">Esencia</a></li>
+                    <li><a href="#menu">Carta</a></li>
+                    <li><a href="#delivery">Delivery</a></li>
+                    <li><a href="#contacto" class="btn-nav">Reservar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- PORTADA / HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">Alta Gastronomía Japonesa · Guatemala</p>
+            <h1>El arte de disfrutar <strong>comienza aquí</strong></h1>
+            <p>Una experiencia culinaria que fusiona la elegancia, la armonía y la tradición milenaria de Japón. Cada detalle tiene su esencia.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary">Explorar Carta</a>
+                <a href="#contacto" class="btn-outline">Reservar Mesa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESENCIA DE MARCA -->
+    <section id="esencia" class="essence">
+        <div class="container">
+            <div class="essence-grid">
+                <div class="essence-image">
+                    <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=900&q=80" alt="Platillo artesanal Sakura sobre piedra negra">
+                </div>
+                <div class="essence-text">
+                    <span class="section-tag">Nuestra Filosofía</span>
+                    <h3>Delicadeza, sencillez y naturalidad en cada platillo</h3>
+                    <p>En <strong>Sakura</strong> creemos que la gastronomía es un ritual para los sentidos. Seleccionamos ingredientes frescos y naturales para crear composiciones equilibradas que invitan a detener el tiempo y apreciar el presente.</p>
+                    <p>Inspirados en la belleza efímera de la flor de cerezo, cuidamos cada corte, textura y aroma para ofrecerte una atmósfera serena y acogedora.</p>
+                    
+                    <div class="pillars">
+                        <div class="pillar-item">
+                            <h4>Elegancia</h4>
+                            <p>Presentación minimalista y cuidado estético en cada detalle.</p>
+                        </div>
+                        <div class="pillar-item">
+                            <h4>Armonía</h4>
+                            <p>Equilibrio perfecto entre sabores, aromas y texturas naturales.</p>
+                        </div>
+                        <div class="pillar-item">
+                            <h4>Tradición</h4>
+                            <p>Técnicas artesanales fieles a la cultura culinaria japonesa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARTA / SELECCIÓN DE PLATILLOS -->
+    <section id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Descubre nuevos sabores</span>
+                <h2 class="section-title">Selección de Autor</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Platillo 1 -->
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <span class="menu-badge">Especialidad</span>
+                        <img src="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=800&q=80" alt="El Camino del Samurái - Sashimi">
+                    </div>
+                    <div class="menu-card-body">
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>El Camino del Samurái</h3>
+                                <span class="menu-price">Q250.00</span>
+                            </div>
+                            <p>Sashimi de atún fresco cortado con precisión artesanal, acompañado de sopa miso tradicional, arroz blanco al vapor, ensalada wakame y té verde.</p>
+                        </div>
+                        <div class="menu-meta">Incluye entrada, plato fuerte y bebida</div>
+                    </div>
+                </article>
+
+                <!-- Platillo 2 -->
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <span class="menu-badge">Armonía</span>
+                        <img src="https://images.unsplash.com/photo-1583623025817-d180a2221d0a?auto=format&fit=crop&w=800&q=80" alt="Jardín Secreto - Sushi">
+                    </div>
+                    <div class="menu-card-body">
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>Jardín Secreto</h3>
+                                <span class="menu-price">Q135.00</span>
+                            </div>
+                            <p>Selección delicada de rollos de cangrejo y aguacate con toque de salsa de anguila, ensalada fresca de pepino japonés y arroz gohan.</p>
+                        </div>
+                        <div class="menu-meta">Ideal para disfrutar en mesa o bento</div>
+                    </div>
+                </article>
+
+                <!-- Platillo 3 -->
+                <article class="menu-card">
+                    <div class="menu-card-img">
+                        <span class="menu-badge">Degustación</span>
+                        <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=800&q=80" alt="Esencia Sakura - Nigiri y Sake">
+                    </div>
+                    <div class="menu-card-body">
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>Esencia Sakura</h3>
+                                <span class="menu-price">Q195.00</span>
+                            </div>
+                            <p>Combinación de nigiris de salmón y atún, rollos especiales de la casa, edamames salteados y una jarra de sake artesanal.</p>
+                        </div>
+                        <div class="menu-meta">Experiencia sensorial completa</div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCIA EN CASA / DELIVERY -->
+    <section id="delivery" class="delivery-banner">
+        <div class="container">
+            <div class="delivery-content">
+                <span class="section-tag">Sakura en casa</span>
+                <h2>La misma elegancia, donde tú estés</h2>
+                <p>Nuestro sistema de empaque tipo Bento ha sido diseñado para preservar la frescura, temperatura y estética de cada platillo hasta tu mesa. Vive la experiencia Sakura en la comodidad de tu hogar u oficina.</p>
+                <a href="#contacto" class="btn-primary">Ordenar a Domicilio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- UBICACIÓN Y RESERVAS -->
+    <section id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Será un placer atenderte</span>
+                <h2 class="section-title">Visítanos o Reserva</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Un momento especial te espera</h3>
+                    <p class="contact-intro">Reserva tu mesa para una velada íntima o solicita tu pedido para llevar directamente desde nuestra cocina.</p>
+                    
+                    <div class="info-item">
+                        <span>Dirección</span>
+                        <p>6ta. Avenida 14-32, Zona 15, Ciudad de Guatemala</p>
+                    </div>
+                    <div class="info-item">
+                        <span>Horario de Atención</span>
+                        <p>Martes a Domingo · 12:00 PM – 10:00 PM</p>
+                    </div>
+                    <div class="info-item">
+                        <span>Teléfono y Pedidos</span>
+                        <p>+502 8397-0066</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Sofía Mendoza" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="servicio">Tipo de Experiencia</label>
+                        <select id="servicio" name="servicio">
+                            <option value="reserva">Reservación en Restaurante</option>
+                            <option value="domicilio">Pedido a Domicilio (Delivery)</option>
+                            <option value="llevar">Orden para Llevar (Pick-up)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="detalle">Fecha, Hora o Detalle del Pedido</label>
+                        <textarea id="detalle" name="detalle" rows="3" placeholder="Indícanos número de personas, fecha o platillos deseados..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Confirmar Solicitud</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="container">
+            <p class="copyright">&copy; 2026 Restaurante Sakura Guatemala. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
